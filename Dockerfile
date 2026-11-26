@@ -36,7 +36,7 @@ RUN curl -sL "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x2EE0EA64E4
     apt-get install -y sbt
 
 # NodeJS PPA
-RUN curl -sL https://deb.nodesource.com/setup_24.x | bash -
+RUN curl -sL https://deb.nodesource.com/setup_26.x | bash -
 RUN apt-get install -y nodejs && npm install npm -g
 
 # Yarn
@@ -61,7 +61,7 @@ RUN curl -fsSL https://packages.cloud.google.com/apt/doc/apt-key.gpg | gpg --dea
     apt-get update && apt-get install -y gcsfuse
 
 # Google Protobuf
-RUN wget https://github.com/protocolbuffers/protobuf/releases/download/v36.1/protoc-36.1-linux-x86_64.zip && unzip protoc-36.1-linux-x86_64.zip -d /usr/local && rm protoc-36.1-linux-x86_64.zip
+RUN wget https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protoc-36.2-linux-x86_64.zip && unzip protoc-36.2-linux-x86_64.zip -d /usr/local && rm protoc-36.2-linux-x86_64.zip
 
 ENV PROTOC /usr/local/bin/protoc
 
